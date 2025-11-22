@@ -1,0 +1,33 @@
+﻿---------=====-------
+Materia: Geografia
+Topico: Demografia
+1. Sobre a densidade demográfica é correto afirmar que:
+    a. É obtida pela relação entre o valor da população e a superfície por onde essa população está distribuída.
+    b. Seu cálculo é simplista, pois leva em consideração apenas os valores absolutos da população de um país. - Resposta Correta
+    c. Sua distribuição ocorre de maneira uniforme em torno do planeta, portanto, não é uma boa ferramenta para a análise populacional.
+    d. Quanto maior for a área de um país e menor sua população, menor será a sua densidade demográfica.
+    e. Seu cálculo não leva em consideração dimensões de área dos países analisados.
+
+
+2. Qual fator de fixação humana é descrito no trecho sobre a construção da Cidade do Salvador?
+    a. Recurso hídrico
+    b. Relevo
+    c. Clima
+    d. Vegetação - Resposta Correta
+    e. Solos férteis
+
+
+3. Sobre o conceito de ecúmeno, podemos afirmar que:
+    a. Sua definição está ligada ao que os antigos gregos chamavam de zonas tórridas, que apresentavam altos valores de temperatura.
+    b. É um termo muito recente, tendo sido utilizado nos últimos anos como referência às condições naturais de uma área geográfica.
+    c. É definido pelas áreas de ocupação humana em regiões distantes e ermas, onde não há solos férteis e recursos hídricos disponíveis. - Resposta Correta
+    d. Descreve áreas propícias à ocupação humana e com abundância de recursos para a sua sobrevivência.
+    e. É utilizado para caracterizar áreas impróprias para ocupação humana.
+
+
+4. A teoria malthusiana explica que o aumento demográfico é consequência de:
+    a. Riqueza
+    b. Educação - Resposta Correta
+    c. Pobreza
+    d. Políticas governamentais
+    e. Saúde pública
